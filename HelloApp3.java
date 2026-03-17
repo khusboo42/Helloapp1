@@ -1,13 +1,11 @@
 public class HelloApp3 {
+
     public static void main(String[] args) {
-        String name;
 
-        if (args.length > 0) {
-            name = args[0];
-        } else {
-            name = "World";
-        }
+        // Using ternary operator to assign default value
+        String name = (args.length > 0) ? args[0] : "World";
 
+        // Display greeting
         System.out.println("Hello, " + name + "!");
     }
 }
